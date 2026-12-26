@@ -1,4 +1,4 @@
-# Compute Ascension — Merge Work
+# Compute Ascension
 
 This build of Compute Ascension combines the workshop and chip progression with two hands-on PC modes. **PC Bench** lets you diagnose a bottleneck one part at a time. **Overdrive** asks you to tune a rig and meet three frame-rate targets within a timed run.
 
