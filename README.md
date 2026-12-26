@@ -1,4 +1,8 @@
-# Compute ASCENSION
+# Compute Ascension — Merge Work
+
+This build of Compute Ascension combines the workshop and chip progression with two hands-on PC modes. **PC Bench** lets you diagnose a bottleneck one part at a time. **Overdrive** asks you to tune a rig and meet three frame-rate targets within a timed run.
+
+## Run it
 
 Open [project.godot](project.godot) in Godot 4.4 or newer, then press **F5** to play.
 Godot 4.4.1 was used for the project checks.
