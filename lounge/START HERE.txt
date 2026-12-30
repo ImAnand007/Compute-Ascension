@@ -1,0 +1,51 @@
+PIXEL PARLOUR 3D     /     Windows 64-bit
+==========================================
+Extract the entire folder, then double-click Pixel Parlour 3D.exe.
+Keep the files together. Godot 4.4.1 is included. No installation or account needed.
+
+Your goal is to turn a five-station café into the host of the Grand Finals.
+Serve five guests on your first day for a $60 bonus. Win all three cups.
+
+FIRST SHIFT
+Press O to open the doors. Riya wants a gaming PC. Look at her and press E
+or press 1 to talk from anywhere. In conversation, press 1 to take her order,
+2 to ask about her game, or E to seat her. The clock waits until you seat her.
+You can check in with seated guests to deliver an outstanding order and see
+how the round went. Listen for guests calling for coffee, soda, or pizza, and
+for cheers and groans when a game ends. Voices come from guests in the room
+and have on-screen captions. Tickets and snacks pay when sessions end. Aim
+at a dirty or broken station and press E to service it. Tab opens your office.
+
+PLAY A ROUND
+Aim at a working setup and press P, then Enter. Five games run on the
+screens. VR tiles, pool, air hockey and pinball are played on the machines
+in the room. Each game shows its controls. Reach a target to earn $40 and
+four fans once per day. Esc pauses. Choose Back to café to resume the shift.
+
+DESIGN THE PARLOUR
+Press B to plan the room. Pick + Game setup, choose a machine, point at
+an open space, press R to rotate, and click to install. You pay on placement.
+Clear the marked entrance and leave room in front of each station.
+Click a fixture to move it. Right-click cancels. Delete removes décor.
+Select walls, floor or lighting to cycle finishes. Set your own café name.
+Furniture and finishes are free. Sell unwanted machines at the station.
+Esc returns to the floor. No time passes while designing.
+
+CONTROLS
+WASD     Walk                 Mouse     Look around
+Shift    Run                  E / click Talk, inspect, clean or repair
+1 to 4   Answer a guest       Tab       Manage the business
+1 in chat Take order/deliver  2 in chat Ask about the game
+B        Design               O         Open for the day
+P        Play a game          Enter     Start round
+F        Change speed         F11       Fullscreen
+H        Help                 M         Voices and sound effects
+Esc      Back or pause        Esc menu  Graphics, save and quit
+
+Choose Fast in the pause menu if the room runs slowly.
+The game saves automatically. Opening a saved shift starts it paused.
+Save file in the portable version
+%APPDATA%\Godot\app_userdata\Pixel Parlour 3D\pixel_parlour_3d_v1.json
+
+Start over erases your 3D progress and high scores after confirmation.
+Your 2D café is saved separately.

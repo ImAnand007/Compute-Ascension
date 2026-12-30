@@ -1,92 +1,54 @@
-# Compute Ascension
+# Pixel Parlour 3D
 
-This build of Compute Ascension combines the workshop and chip progression with two hands-on PC modes. **PC Bench** lets you diagnose a bottleneck one part at a time. **Overdrive** asks you to tune a rig and meet three frame-rate targets within a timed run.
+Build a neighbourhood gaming café into the home of the Grand Finals. Walk the floor, talk to guests, keep the machines running, and win three tournament cups. The first-person game runs offline and saves separately from the 2D edition.
 
-## Run it
+**Windows** — Run the packaging command below, then open the generated folder in playtest and double-click **Pixel Parlour 3D.exe**. Keep its folder together. The game includes Godot 4.4.1. Choose **Fast** in the pause menu for lighter graphics.
 
-Open [project.godot](project.godot) in Godot 4.4 or newer, then press **F5** to play.
-Godot 4.4.1 was used for the project checks.
+![The first-person café](docs/lounge-first.png)
 
-- [Overdrive build](docs/overdrive-build-preview.png) · [Live challenge](docs/overdrive-preview.png) · [3D motherboard](docs/overdrive-rig-preview.png) · [Gold medal](docs/overdrive-gold-preview.png)
-- [Play guide and hardware references](docs/README.md)
-- [Copy-ready UI design prompts](docs/UI_PROMPTS.md)
-- [Workshop](docs/workshop-preview.png) · [Device inspector](docs/workshop-focus-preview.png)
-- [Section menu](docs/menu-preview.png) · [Compute](docs/compute-preview.png) · [Parts lab](docs/parts-lab-preview.png)
-- [Starter chip](docs/starter-preview.png) · [Three clusters](docs/circuit-preview.png) · [Quantum chip](docs/quantum-preview.png)
-- [Quantum boards](docs/boards-preview.png) · [Weekly datacenter event](docs/datacenter-preview.png) · [PC Bench](docs/bench-preview.png)
+### Your first morning
 
-## Live circuit
+1. Press **O** to open. Walk with **WASD**, run with **Shift**, and look around with the mouse.
+2. Face Riya and press **E** to hear what she wants. In conversation, press **1** to take her order, **2** to ask about the game, or **E** to seat her. You can also answer waiting guests from anywhere with **1–4**.
+3. Listen for order callouts, cheers, and groans as you walk the café. Each guest has their own English voice, with captions and audio positioned in the room. **M** toggles voices and sound effects. Check in with seated guests to deliver orders and see their scores. Guests pay at the end of their sessions. Use **E** or click to clean and repair stations. Serve five guests for the first $60 bonus.
+4. Press **Tab** to check supplies, business upgrades and tournament goals. **F** changes time speed, **H** opens help and **Esc** pauses. See the [controls and save location](lounge/START%20HERE.txt).
 
-Click the CPU in the workshop or choose **Computer lab** from Sections. The CPU
-zooms into the live board. Use **Back to Workshop** or **Esc** to return. The existing
-component assembly screen is available as **Parts lab**.
+### Make the room yours
 
-**Live Die** starts with four cores on one chip. Follow blue requests from
-Users through the tokenizer and green tokens from the cores to Billing.
-Completed requests earn shared compute credits. Upgrade the clock, power
-and memory, add up to nine cores per chip and scale to four clusters.
-Each cluster uses the same upgrades. The workshop monitor shows the live die.
+Press **B** to pause the shift and edit the 16 × 12 m room. Choose **+ Game setup**, point at an open spot, press **R** to rotate and click to install. You pay when you place it. Keep the entrance and paths to stations clear.
 
-Above 72% heat, clock speed and GPU capacity drop by 30%. At 100% the circuit
-shuts down for four seconds. **Spin Fan** gives five seconds of extra cooling
-and recharges in twelve seconds. Upgrade cooling for a permanent improvement.
+Click furniture or the counter to move it. Right-click cancels. **Delete** removes a decoration. **Clear décor** asks for confirmation and keeps the counter and stations. Change the sign, floor, walls and lighting to give your café a new look.
 
-**Boards** tracks your progress through CHIP-17NM → 7NM → 5NM → 3NM → QUANTUM.
-Ascend keeps your installed upgrades. At Quantum, fill four quadrants each
-on Atom Grid, Transmon, Ion Trap and Majorana. Each quadrant adds 25% of
-base request throughput across all chips.
+![Overhead room designer](docs/lounge-plan.png)
 
-**Datacenter** unlocks at 7NM. Add GPUs, boost their speed and build up to
-four nodes. A local weekly contract rotates between load, stress and spike
-tests on Mondays at 00:00 UTC. Meet the job target in 60 seconds of play to
-earn the reward once that week. A shutdown costs time. You can retry after
-a timeout. Runs continue in the workshop and resume from your save within
-the same week. Hardware upgrades carry over to the next week.
+### Play at your own stations
 
-**PC Bench** has eight practice PCs with one problem each, such as slow loading,
-stutter or overheating. Try three parts and compare the result before and after.
-The first solution to each case pays 25 credits. Practice parts never change your
-own chip.
+Aim at a working station and press **P**, then **Enter**. The café clock pauses during your round. **Esc** opens the pause menu. Choose **Back to café** to get back on the floor. Reach a score target to earn $40 and four fans once per day.
 
-## Overdrive
+| Station | Game |
+| --- | --- |
+| Gaming PC | **Target Blitz**. Click moving targets in a 3D shooting gallery. |
+| Console | **Sky Sprint**. Jump rooftop vents with **Space**. |
+| Arcade | **Star Patrol**. Steer with the mouse and hold **Space** to fire. |
+| Racing sim | **Rush Lane**. Use **Left** and **Right** to overtake traffic. |
+| VR arena | **Echo Grid**. Click pairs of matching holographic tiles. Use the mouse and monitor. |
+| Pool | **Pocket Trio**. Aim and shoot the cue ball on the café table. |
+| Air hockey | **Ice Duel**. Move the mouse to control your paddle. |
+| Dance | **Beat Steps**. Tap **A S D F** as notes cross the line. |
+| Pinball | **Orbit Pop**. Use **Left** and **Right** to work the flippers. |
 
-Choose **Sections → Overdrive** or **Computer lab → Overdrive**. You have 30 seconds to
-pass three gaming workloads. Each one has its own ten-second average FPS target.
-Clear **Neon Sprint** to unlock **After Hours**, then **Glass City**, **Heatwave**
-and **Redline**. Start with PC Bench if you want to practise one part at a time.
+![A customer playing Rush Lane](docs/lounge-driver.png)
 
-1. Hover over a part on the test rig or its row to see what it does. Use **+** and
-   **−** to allocate points. Read the RAM requirement for all three waves and leave
-   power for boosting. These parts belong to the trial and cost no workshop credits.
-2. Click **Start Run**. Compare CPU time and GPU time in milliseconds. The longer
-   time limits the rate of completed frames. A shortage of RAM adds a wait.
-3. Press **1** for CPU boost or **2** for GPU boost. Each raises its processor's
-   speed by 40%. Only one runs at a time. Press the same key to turn it off.
-   Two continuous seconds above the PSU rating ends the attempt.
-4. Press **3** for a four-second fan burst. You get two per run, ten seconds apart.
-   Above 72% heat you lose 30% of your FPS. At 100% heat the run ends.
-5. Starting in Glass City, watch the orange time ranges. A four-second shift can
-   move the work from CPU to GPU or back again. Look at the live times before
-   switching. All three shortcuts also have clickable controls.
+Customers walk around the café, settle at their stations and play live rounds. Their rigs move their feet, hands and heads for each activity. The room and games use stylized 3D meshes with [original face and environment textures](lounge/ART.md).
 
-The lowest wave percentage sets the medal. **100%** wins bronze, **103%** silver
-and **106%** gold. Each new medal pays 50 credits times the stage number once.
-Use the arrows beside the stage name to advance or replay for a personal best.
-**Refit Rig** keeps your parts for another attempt. Switching Lab tabs pauses a run.
-Leaving the Lab ends the attempt. Personal bests and credits use the workshop save.
+### Run and test in Godot
 
-The workloads, temperatures, watts and FPS are game simulations. They do not
-measure or change the player's actual PC.
+Open [project.godot](project.godot) and press **F5** to run [the 3D café](lounge/lounge.tscn). The editor and the Windows package each keep their own `user://pixel_parlour_3d_v1.json`. Open shifts resume paused.
 
-## Checks
+Run these commands from the project root using Godot 4.4.1. The last command builds the portable folder using the Windows editor executable.
 
-Run the checks with Godot 4.4 or newer from the project directory.
-
-```text
-godot --headless --path . --script res://tests/workshop_smoke.gd
-godot --headless --path . --script res://tests/ui_smoke.gd
-godot --headless --path . --script res://tests/circuit_smoke.gd
-godot --headless --path . --script res://tests/pc_smoke.gd
-godot --headless --path . --script res://tests/overdrive_smoke.gd
-godot --headless --path . --script res://tests/progression_smoke.gd
+```sh
+godot --headless --script res://lounge/tests/check.gd
+godot --script res://lounge/tests/capture.gd
+godot --headless --script res://lounge/tests/pack.gd
 ```
